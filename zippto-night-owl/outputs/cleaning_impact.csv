@@ -1,0 +1,5 @@
+mistake,metric,correct,wrong
+Skip UTC to IST conversion,Night orders since launch,29343.0,23928.0
+Band refunds by their own timestamp,Night refund rate %,2.72,3.71
+Count only exact-copy rows as duplicates,Duplicate rows,3702.0,1133.0
+Ignore night store cost,Margin per night order (Rs),-21.52,48.71

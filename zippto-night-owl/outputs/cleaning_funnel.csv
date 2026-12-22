@@ -1,0 +1,7 @@
+step,rows
+Raw rows,340249
+minus duplicate rows,-3702
+minus test orders,-900
+minus refund rows (kept as a column),-10005
+minus cancelled orders,-8661
+Clean delivered orders,316981

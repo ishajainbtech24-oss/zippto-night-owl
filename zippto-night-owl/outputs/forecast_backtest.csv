@@ -1,0 +1,6 @@
+model,mape_pct
+Log-decay trend,2.6365035716778547
+Mean of last 14 days,2.746431531098691
+Mean of last 28 days,3.57296262230645
+"Weekday mean, last 28 days",3.902486721748233
+Seasonal naive (last week),4.151012922561045

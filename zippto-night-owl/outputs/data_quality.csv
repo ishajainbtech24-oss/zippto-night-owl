@@ -1,0 +1,7 @@
+issue,rows_affected,fix
+City names: 13 spellings for 4 cities (incl. trailing spaces),102359,"Trim, lower-case and map to 4 names; every result checked against the store's city"
+UTC timestamps mixed with IST (all legacy_pos rows),102224,"Add 5 h 30 min before deriving date, hour, night and launch flags"
+Duplicate rows,3702,"Keep one row per order_id, after standardising"
+Refunds stored as negative rows,10005,Move to a refund column on the original order; band by the original order's time
+"Test orders (is_test, customer C_TEST_QA)",900,Remove
+Cancelled orders,8661,Exclude: the brief asks for delivered orders

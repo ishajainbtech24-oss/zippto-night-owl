@@ -1,0 +1,6 @@
+-r requirements.txt
+matplotlib
+playwright
+nbformat
+nbconvert
+ipykernel
